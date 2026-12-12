@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="description" content="The 20 contractors that received the most, their combined 53.4% share, and for each one the contracting format and service types behind the money.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LUMA Energy: top recipients, for what and how</title>
+<meta name="claude:search" content="Dashboard of the 20 contractors that received the most money in the Puerto Rico Comptroller contract records for LUMA Energy. Shows their combined dollar total and percent of the 10.35 billion net total, donut charts by contracting format and service type, and for each contractor the service types awarded under each format.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f5f6f8;--surface:#fff;--ink:#16212c;--mute:#5d6b79;--line:#dde2e8;--neg:#b3261e;--sel:#e6f1f2;--bar:#1f6f78;--oth:#c5ccd3;
+--c0:#1f6f78;--c1:#c2571a;--c2:#6b5ca5;--c3:#8a8f98;--c4:#2e8b57;--c5:#b8860b;--c6:#c0392b;--c7:#3b6fb6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#12181e;--surface:#1a222a;--ink:#e8edf2;--mute:#97a5b3;--line:#2b3641;--neg:#ff8a80;--sel:#203a3e;--bar:#5fb4bd;--oth:#3a4753;--c0:#5fb4bd;--c1:#e8895a;--c2:#a99bdc;--c3:#aab0b8;--c4:#6fcf97;--c5:#e0b84d;--c6:#ef8b80;--c7:#7fa8e0}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#12181e;--surface:#1a222a;--ink:#e8edf2;--mute:#97a5b3;--line:#2b3641;--neg:#ff8a80;--sel:#203a3e;--bar:#5fb4bd;--oth:#3a4753;--c0:#5fb4bd;--c1:#e8895a;--c2:#a99bdc;--c3:#aab0b8;--c4:#6fcf97;--c5:#e0b84d;--c6:#ef8b80;--c7:#7fa8e0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:22px;margin:0 0 4px;font-weight:600}h2{font-size:16px;margin:0 0 8px;font-weight:600}.sub{color:var(--mute);margin:0 0 14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px}
+.hero{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-bottom:16px}
+.big{font-size:30px;font-weight:600;line-height:1.1}.pct{font-size:20px;font-weight:600;color:var(--bar)}
+.mute{color:var(--mute);font-size:13px}
+.three{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px;align-items:start}
+.top{display:flex;gap:14px;flex-wrap:wrap;align-items:center}.leg{flex:1;min-width:210px}
+.lr{display:grid;grid-template-columns:14px minmax(0,1fr) auto auto;gap:8px;align-items:center;padding:3px 0;font-size:13.5px;border-bottom:1px dotted var(--line)}
+.lr small{color:var(--mute);text-align:right;min-width:44px}.sw{width:12px;height:12px;border-radius:3px;display:inline-block}
+.v{font-variant-numeric:tabular-nums;font-weight:500;white-space:nowrap}
+.it{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:transparent;color:inherit;padding:9px 12px;cursor:pointer;font:inherit}
+.it:hover,.it[aria-current=true]{background:var(--sel)}
+.it .t{display:grid;grid-template-columns:24px minmax(0,1fr) auto auto;gap:8px;align-items:baseline}.it .t i{font-style:normal;color:var(--mute);font-size:12px;text-align:right}
+.it .t small{color:var(--mute);min-width:44px;text-align:right}
+.tr{height:7px;background:var(--line);border-radius:4px;margin:5px 0 0 32px;position:relative}.tr b{position:absolute;inset:0 auto 0 0;background:var(--bar);border-radius:4px}
+.xr{display:grid;grid-template-columns:14px minmax(0,1fr) auto auto;gap:8px;padding:5px 0;font-size:14px;align-items:start;border-bottom:1px dotted var(--line)}
+.xr small{color:var(--mute)}.fhd{margin-top:12px;font-weight:600;font-size:14px;display:flex;gap:8px;align-items:center}.fhd .v{margin-left:auto}
+.list{padding:0;overflow:hidden}.note{color:var(--mute);font-size:13px;margin-top:16px}
+@media(max-width:820px){.grid,.three{grid-template-columns:1fr}}
+.site{max-width:1180px;margin:0 auto;padding:12px 16px 0;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px}.site a{color:var(--bar,var(--c0,#1f6f78));text-decoration:none}.site a:hover{text-decoration:underline}.site a[aria-current=page]{color:var(--ink);font-weight:600;text-decoration:none}</style></head><body><nav class="site" aria-label="Dashboards"><a href="index.html">&larr; All dashboards</a><a href="spend-by-service.html">Where the money went</a><a href="top20-recipients.html" aria-current="page">Top 20 recipients</a><a href="services-formats.html">What was bought, how, and from whom</a><a href="contractors.html">Every contractor, ranked</a><a href="contracting-formats.html">The 8 contracting formats</a></nav><main>
+<h1>LUMA Energy: top recipients, for what and how</h1>
+<p class="sub">The 20 contractors with the most net $ value, out of the reconciled total of $10,345,971,888 across 3,569 records.</p>
+<div class="card hero" id="hero"></div>
+<div class="three" id="three"></div>
+<div class="grid"><div class="card list" id="list"></div><div class="card" id="det"></div></div>
+<p class="note">Values are net sums of the $Value column (column H), so negative amendments reduce totals. Percentages are of the net total of $10,345,971,888. Donut slices show positive values only. Contractor names are grouped as written in the source, with extra spaces removed. Service types in the donut beyond the top 7 are grouped as Other service types.</p>
+</main>
+<script>
+const P={"total":10345971888.16,"fmts":["Otros","Solicitud de Propuesta (RFP)","No Aplica","Sin formato (en blanco)","Solicitud de Calificaciones (RFQ)","Solicitud de Cotizaci\u00f3n","Subasta P\u00fablica","Subasta Informal"],"rows":[{"c":"ITRON, INC.","v":664660453.79,"n":6,"f":[[1,664363618.12,3],[2,241138.71,2],[3,55696.96,1]],"x":[[1,"SERVICIOS DE INSTALACI\u00d3N",664363618.12,3],[2,"RENOVACI\u00d3N DE LICENCIAS",197498.68,1],[3,"RENOVACI\u00d3N DE LICENCIAS",55696.96,1],[2,"ADQUISICI\u00d3N DE LICENCIAS",43640.03,1]]},{"c":"MASTER LINK CORPORATION","v":544140000.0,"n":10,"f":[[1,523140000.0,8],[2,21000000.0,2]],"x":[[1,"INSTALACIONES EL\u00c9CTRICAS",521750000.0,3],[2,"SERVICIOS DE MANTENIMIENTO Y REPARACI\u00d3N DE EQUIPO",21000000.0,2],[1,"HELIC\u00d3PTEROS",1390000.0,5]]},{"c":"WRIGHT TREE SERVICE OF PUERTO RICO, LLC","v":539677963.83,"n":5,"f":[[0,488000000.0,4],[1,51677963.83,1]],"x":[[0,"SERVICIOS DE MANTENIMIENTO DE \u00c1REAS VERDES",488000000.0,4],[1,"SERVICIOS DE MANTENIMIENTO DE \u00c1REAS VERDES",51677963.83,1]]},{"c":"ASPLUNDH TREE EXPERT LLC","v":488000000.0,"n":5,"f":[[0,488000000.0,5]],"x":[[0,"SERVICIOS DE MANTENIMIENTO DE \u00c1REAS VERDES",488000000.0,5]]},{"c":"MARATHON, LLC","v":487426050.66,"n":14,"f":[[1,451250863.44,3],[0,35932170.1,8],[4,243017.12,3]],"x":[[1,"INSTALACIONES EL\u00c9CTRICAS",450000000.0,2],[0,"INSTALACIONES EL\u00c9CTRICAS",30000000.0,3],[0,"MATERIALES Y EFECTOS DE ELECTRICIDAD Y/O PLOMER\u00cdA",5750000.0,3],[1,"SERVICIOS DE OPERACI\u00d3N Y MANTENIMIENTO DE L\u00cdNEAS",1250863.44,1],[0,"ESTACIONAMIENTOS",182170.1,2],[4,"IMPERMEABILIZACI\u00d3N DE TECHO",98560.0,1],[4,"GENERADOR DE ELECTRICIDAD",97073.12,1],[4,"ESCALERAS",47384.0,1]]},{"c":"TRANS AMERICAN POWER PRODUCTS, INC.","v":376237220.0,"n":1,"f":[[2,376237220.0,1]],"x":[[2,"EQUIPO DE ALUMBRADO",376237220.0,1]]},{"c":"ATKINSREALIS CARIBE LLP","v":276342733.0,"n":6,"f":[[0,253949933.0,4],[1,22392800.0,2]],"x":[[0,"INSTALACIONES EL\u00c9CTRICAS",128024523.0,2],[0,"CONSULTOR\u00cdA EN INFRAESTRUCTURA",125925410.0,2],[1,"SERVICIOS DE GERENCIA DE PROYECTOS",21592800.0,1],[1,"SERVICIOS DE ARQUITECTURA Y DISE\u00d1O",800000.0,1]]},{"c":"CERES ENVIRONMENTAL SERVICES, INC.","v":234356849.0,"n":11,"f":[[0,224856849.0,8],[2,9500000.0,3]],"x":[[0,"SERVICIOS DE MANTENIMIENTO DE \u00c1REAS VERDES",172000000.0,5],[0,"ESCOMBROS",52856849.0,3],[2,"SERVICIOS DE MANTENIMIENTO DE \u00c1REAS VERDES",9500000.0,3]]},{"c":"MASTEC RENEWABLES PUERTO RICO, LLC","v":230000000.0,"n":7,"f":[[1,225000000.0,2],[0,5000000.0,5]],"x":[[1,"INSTALACIONES EL\u00c9CTRICAS",225000000.0,2],[0,"INSTALACIONES EL\u00c9CTRICAS",5000000.0,5]]},{"c":"AMBOR STRUCTURES, INC.","v":207400460.0,"n":2,"f":[[2,207400460.0,1],[3,0.0,1]],"x":[[2,"EQUIPO DE ALUMBRADO",207400460.0,1],[3,"EQUIPO DE ALUMBRADO",0.0,1]]},{"c":"CONTINENTAL LORD, INC.","v":182564797.42,"n":12,"f":[[1,151250000.0,8],[0,31314797.42,4]],"x":[[1,"INSTALACIONES EL\u00c9CTRICAS",142250000.0,6],[0,"INSTALACIONES EL\u00c9CTRICAS",31314797.42,4],[1,"SERVICIOS DE OPERACI\u00d3N Y MANTENIMIENTO DE L\u00cdNEAS",9000000.0,2]]},{"c":"CERES ENVIRONMENTAL SERVICES, INC","v":175560382.47,"n":2,"f":[[1,175560382.47,2]],"x":[[1,"SERVICIOS DE MANTENIMIENTO DE \u00c1REAS VERDES",175560382.47,2]]},{"c":"TEKNIEK CONSTRUCTION, INC","v":164418032.24,"n":2,"f":[[1,164418032.24,2]],"x":[[1,"SERVICIOS DE MANTENIMIENTO DE \u00c1REAS VERDES",164418032.24,2]]},{"c":"XPERT'S, LLC","v":151948653.32,"n":2,"f":[[1,151948653.32,2]],"x":[[1,"SERVICIOS DE MANTENIMIENTO DE \u00c1REAS VERDES",151948653.32,2]]},{"c":"WEG TRANSFORMERS USA LLC","v":150000000.0,"n":1,"f":[[0,150000000.0,1]],"x":[[0,"BOMBAS, M\u00c1QUINAS, MOTORES Y TRANSFORMADORES",150000000.0,1]]},{"c":"SARGENT & LUNDY PUERTO RICO, L.L.C.","v":133719282.0,"n":4,"f":[[0,133719282.0,4]],"x":[[0,"CONSULTOR\u00cdA EN INFRAESTRUCTURA",131219282.0,3],[0,"CONSULTOR\u00cdA ADMINISTRATIVA",2500000.0,1]]},{"c":"TRC SOLUTIONS, INC.","v":130849110.0,"n":9,"f":[[1,130849110.0,9]],"x":[[1,"SERVICIOS DE GERENCIA DE PROYECTOS",96320000.0,3],[1,"SERVICIOS DE INGENIER\u00cdA",23700000.0,2],[1,"SERVICIOS DE ARQUITECTURA Y DISE\u00d1O",10829110.0,4]]},{"c":"WRIGHT TREE SERVICE OF PUERTO RICO, LLC.","v":130593696.0,"n":9,"f":[[3,130593696.0,9]],"x":[[3,"SERVICIOS DE MANTENIMIENTO DE \u00c1REAS VERDES",130593696.0,9]]},{"c":"LINXON US LLC","v":128024523.0,"n":2,"f":[[0,128024523.0,2]],"x":[[0,"INSTALACIONES EL\u00c9CTRICAS",128024523.0,2]]},{"c":"BURNS & MCDONNELL CARIBBEAN (PUERTO RICO), P-LLC","v":126761065.0,"n":1,"f":[[0,126761065.0,1]],"x":[[0,"CONSULTOR\u00cdA EN INFRAESTRUCTURA",126761065.0,1]]}],"aggF":[[1,2711851423.42],[0,2065558619.52],[2,614378818.71],[3,130649392.96],[4,243017.12]],"aggT":[["SERVICIOS DE MANTENIMIENTO DE \u00c1REAS VERDES",1831698727.86],["INSTALACIONES EL\u00c9CTRICAS",1661363843.42],["SERVICIOS DE INSTALACI\u00d3N",664363618.12],["EQUIPO DE ALUMBRADO",583637680.0],["CONSULTOR\u00cdA EN INFRAESTRUCTURA",383905757.0],["BOMBAS, M\u00c1QUINAS, MOTORES Y TRANSFORMADORES",150000000.0],["SERVICIOS DE GERENCIA DE PROYECTOS",117912800.0],["ESCOMBROS",52856849.0],["SERVICIOS DE INGENIER\u00cdA",23700000.0],["SERVICIOS DE MANTENIMIENTO Y REPARACI\u00d3N DE EQUIPO",21000000.0],["SERVICIOS DE ARQUITECTURA Y DISE\u00d1O",11629110.0],["SERVICIOS DE OPERACI\u00d3N Y MANTENIMIENTO DE L\u00cdNEAS",10250863.44],["MATERIALES Y EFECTOS DE ELECTRICIDAD Y/O PLOMER\u00cdA",5750000.0],["CONSULTOR\u00cdA ADMINISTRATIVA",2500000.0],["HELIC\u00d3PTEROS",1390000.0],["RENOVACI\u00d3N DE LICENCIAS",253195.64],["ESTACIONAMIENTOS",182170.1],["IMPERMEABILIZACI\u00d3N DE TECHO",98560.0],["GENERADOR DE ELECTRICIDAD",97073.12],["ESCALERAS",47384.0],["ADQUISICI\u00d3N DE LICENCIAS",43640.03]],"n20":111},F=P.fmts,R=P.rows,TOT=P.total;
+const T20=R.reduce((a,r)=>a+r.v,0);let sel=0;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function m(v){const a=Math.abs(v),s=v<0?'-':'';if(a>=1e9)return s+'$'+(a/1e9).toFixed(2)+'B';if(a>=1e6)return s+'$'+(a/1e6).toFixed(2)+'M';if(a>=1e3)return s+'$'+(a/1e3).toFixed(1)+'K';return s+'$'+a.toFixed(0)}
+const full=v=>'$'+v.toLocaleString('en-US',{maximumFractionDigits:0});
+const pc=(v,t)=>t?(v/t*100).toFixed(v/t<0.001&&v>0?2:1)+'%':'0%';
+const val=v=>`<span class="v" style="${v<0?'color:var(--neg)':''}" title="${full(v)}">${m(v)}</span>`;
+const col=i=>`var(--c${i%8})`;
+function donut(parts,sz){const p=parts.filter(x=>x[1]>0),T=p.reduce((a,x)=>a+x[1],0)||1,R0=70,r=42,cx=80,cy=80;let a0=-Math.PI/2,o='';
+ if(p.length===1)o=`<circle cx="${cx}" cy="${cy}" r="${(R0+r)/2}" fill="none" stroke="${p[0][2]}" stroke-width="${R0-r}"/>`;
+ else p.forEach(x=>{const a1=a0+x[1]/T*2*Math.PI,l=a1-a0>Math.PI?1:0,pt=(q,a)=>[cx+q*Math.cos(a),cy+q*Math.sin(a)];
+  const A=pt(R0,a0),B=pt(R0,a1),C=pt(r,a1),D=pt(r,a0);
+  o+=`<path d="M${A}A${R0},${R0} 0 ${l} 1 ${B}L${C}A${r},${r} 0 ${l} 0 ${D}Z" fill="${x[2]}" stroke="var(--surface)" stroke-width="1.5"><title>${esc(x[0])}: ${full(x[1])}</title></path>`;a0=a1});
+ return`<svg width="${sz||150}" height="${sz||150}" viewBox="0 0 160 160" role="img" aria-label="Donut chart" style="flex:0 0 auto">${o}</svg>`}
+function legend(parts,t){return`<div class="leg">${parts.map(x=>`<div class="lr"><i class="sw" style="background:${x[2]}"></i><span>${esc(x[0])}</span>${val(x[1])}<small>${pc(x[1],t)}</small></div>`).join('')}</div>`}
+function hero(){
+ $('#hero').innerHTML=`<div>${donut([['Top 20 contractors',T20,'var(--c0)'],['All other contractors',TOT-T20,'var(--oth)']],150)}</div>
+ <div style="flex:1;min-width:240px"><div class="mute">Top 20 contractors received</div><div class="big">${full(T20)}</div><div class="pct">${pc(T20,TOT)} of ${full(TOT)}</div>
+ <div class="mute" style="margin-top:6px">All other contractors: ${full(TOT-T20)} (${pc(TOT-T20,TOT)}). Top 20 holds ${P.n20} of 3,569 records.</div></div>`}
+function three(){
+ const fp=P.aggF.map(x=>[F[x[0]],x[1],col(x[0])]);
+ let tp=P.aggT.slice(0,7).map((x,i)=>[x[0],x[1],col(i)]);const rest=P.aggT.slice(7).reduce((a,x)=>a+x[1],0);
+ if(P.aggT.length>7)tp.push(['Other service types',rest,'var(--oth)']);
+ const s20=P.aggT.reduce((a,x)=>a+x[1],0);
+ $('#three').innerHTML=`<div class="card"><h2>Top 20: how it was awarded</h2><div class="top">${donut(fp,140)}${legend(fp,T20)}</div></div><div class="card"><h2>Top 20: what was purchased</h2><div class="top">${donut(tp,140)}${legend(tp,s20)}</div></div>`}
+function list(){const mx=Math.max(...R.map(r=>r.v),1);
+ $('#list').innerHTML=R.map((r,i)=>`<button class="it" data-i="${i}" aria-current="${i===sel}"><div class="t"><i>${i+1}</i><span>${esc(r.c)}</span>${val(r.v)}<small>${pc(r.v,TOT)}</small></div><div class="tr"><b style="width:${r.v/mx*100}%"></b></div></button>`).join('')}
+function det(){const r=R[sel];const fp=r.f.map(x=>[F[x[0]],x[1],col(x[0])]);
+ let body='';r.f.forEach(f=>{body+=`<div class="fhd"><i class="sw" style="background:${col(f[0])}"></i>${esc(F[f[0]])}${val(f[1])}<small class="mute">${pc(f[1],r.v)}</small></div>`+r.x.filter(x=>x[0]===f[0]).map(x=>`<div class="xr"><span></span><span>${esc(x[1])}<br><small>${x[3]} records</small></span>${val(x[2])}<small>${pc(x[2],r.v)}</small></div>`).join('')});
+ $('#det').innerHTML=`<h2>${esc(r.c)}</h2><div class="top">${donut(fp,140)}<div class="leg"><div class="big">${full(r.v)}</div><div class="pct">${pc(r.v,TOT)} of total</div><div class="mute">${r.n} records. Percentages in the list below are shares of this contractor.</div></div></div>${body}`}
+function render(){hero();three();list();det()}
+document.addEventListener('click',e=>{const b=e.target.closest('.it');if(b){sel=+b.dataset.i;list();det()}});
+render();
+</script></body></html>

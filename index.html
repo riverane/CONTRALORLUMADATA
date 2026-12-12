@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LUMA Energy contracts: who got paid, for what, and how</title>
+<meta name="description" content="Interactive dashboards of $10.35 billion in LUMA Energy contracts from the Puerto Rico Comptroller records, by service type, contracting format and contractor.">
+<meta property="og:title" content="LUMA Energy contracts: who got paid, for what, and how">
+<meta property="og:description" content="Five interactive dashboards of $10.35 billion in LUMA Energy contracts, by service type, contracting format and contractor.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f5f6f8;--surface:#fff;--ink:#16212c;--mute:#5d6b79;--line:#dde2e8;--bar:#1f6f78;--sel:#e6f1f2}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#12181e;--surface:#1a222a;--ink:#e8edf2;--mute:#97a5b3;--line:#2b3641;--bar:#5fb4bd;--sel:#203a3e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:36px 16px 56px}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.15;margin:0 0 10px;font-weight:600}
+.lead{color:var(--mute);font-size:18px;max-width:700px;margin:0 0 28px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:32px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px}
+.kpi b{display:block;font-size:24px;font-weight:600;line-height:1.2}.kpi span{color:var(--mute);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.card{position:relative;display:flex;flex-direction:column;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;color:inherit;text-decoration:none}
+.card:hover,.card:focus-visible{border-color:var(--bar);background:var(--sel);outline:none}
+.card h2{font-size:18px;margin:0;font-weight:600}.card p{margin:0;color:var(--mute);font-size:14.5px;flex:1}
+.n{font-size:12px;color:var(--mute)}.go{color:var(--bar);font-weight:500;font-size:14px;margin-top:6px}
+h3{font-size:16px;margin:36px 0 8px;font-weight:600}
+.about{color:var(--mute);font-size:14.5px}.about p{margin:0 0 10px;max-width:760px}
+footer{margin-top:36px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+</style></head><body><main>
+<h1>LUMA Energy contracts: who got paid, for what, and how</h1>
+<p class="lead">Five interactive dashboards that break down $10.35 billion in contracts by service type, contracting format and contractor.</p>
+<div class="kpis">
+<div class="kpi"><b>$10.35B</b><span>Net contract value</span></div>
+<div class="kpi"><b>3,569</b><span>Contract and amendment records</span></div>
+<div class="kpi"><b>959</b><span>Contractors</span></div>
+<div class="kpi"><b>145</b><span>Service types</span></div>
+<div class="kpi"><b>53.4%</b><span>Share held by the top 20 contractors</span></div>
+</div>
+<div class="grid"><a class="card" href="spend-by-service.html"><span class="n">1</span><h2>Where the money went</h2><p>The simplest view. A donut chart and ranked list showing how the $10.35B splits across all 145 service types, in dollars, percent and running total.</p><span class="go">Open dashboard &rarr;</span></a><a class="card" href="top20-recipients.html"><span class="n">2</span><h2>Top 20 recipients</h2><p>The 20 contractors that received the most, their combined 53.4% share, and for each one the contracting format and service types behind the money.</p><span class="go">Open dashboard &rarr;</span></a><a class="card" href="services-formats.html"><span class="n">3</span><h2>What was bought, how, and from whom</h2><p>Pick any service type to see which contracting formats were used and the top 20 contractors. A second view does the same for each contracting format.</p><span class="go">Open dashboard &rarr;</span></a><a class="card" href="contractors.html"><span class="n">4</span><h2>Every contractor, ranked</h2><p>All 959 contractors rolled up by name from largest to smallest, with a color bar for contracting format and the service types they were awarded.</p><span class="go">Open dashboard &rarr;</span></a><a class="card" href="contracting-formats.html"><span class="n">5</span><h2>The 8 contracting formats</h2><p>One tab per contracting format. Each ranks its service types and opens up to every contractor, from highest to lowest dollar value.</p><span class="go">Open dashboard &rarr;</span></a></div>
+<h3>About the data</h3>
+<div class="about">
+<p>Source: the contracts registry of the Oficina de la Contralora de Puerto Rico (Office of the Comptroller of Puerto Rico), filtered to the entity “LUMA Energy - Autoridad de Energía Eléctrica de Puerto Rico”. It has 3,569 records.</p>
+<p>Dollar figures are net sums of the $Value column, so negative amendments reduce totals. Contractor names are grouped as written in the source, with extra spaces removed, so a company spelled two ways appears as two contractors. Records with no contracting format (359) or no service type (3) are shown as “blank”.</p>
+</div>
+<footer>Independent analysis of public records. Not affiliated with LUMA Energy or the Oficina de la Contralora de Puerto Rico.</footer>
+</main></body></html>
